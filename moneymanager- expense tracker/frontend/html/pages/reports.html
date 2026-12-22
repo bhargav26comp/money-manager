@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports | Money Manager</title>
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/pages/reports.css">
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <a class="logo" href="dashboard.html">Money Manager</a>
+      <nav aria-label="Main navigation">
+        <a href="dashboard.html">Dashboard</a><a href="transactions.html">Transactions</a><a href="add-transaction.html">Add transaction</a><a href="budgets.html">Budgets</a><a class="active" aria-current="page" href="reports.html">Reports</a><a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div><h1>Reports</h1><p>Understand your financial patterns.</p></div></header>
+      <section class="page-content">
+        <section class="card report-filters">
+          <div class="form-group"><label for="report-period">Reporting period</label><select id="report-period"><option>This month</option><option>Last month</option><option>Last 3 months</option><option>This year</option><option>Custom range</option></select></div>
+          <div class="form-group"><label for="report-from">From</label><input id="report-from" type="date"></div>
+          <div class="form-group"><label for="report-to">To</label><input id="report-to" type="date"></div>
+        </section>
+        <section class="report-summary" aria-label="Report summary">
+          <article class="card"><h2>Total income</h2><strong class="value income">₹0.00</strong></article>
+          <article class="card"><h2>Total expenses</h2><strong class="value expense">₹0.00</strong></article>
+          <article class="card"><h2>Net savings</h2><strong class="value">₹0.00</strong></article>
+        </section>
+        <section class="report-chart-grid">
+          <article class="card report-chart"><h2>Income and expenses over time</h2><p>Chart placeholder</p></article>
+          <article class="card report-chart"><h2>Expenses by category</h2><p>Chart placeholder</p></article>
+        </section>
+        <section class="card"><h2>Report details</h2><p>Your detailed financial breakdown will appear here.</p></section>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

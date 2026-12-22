@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transactions | Money Manager</title>
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/pages/transactions.css">
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <a class="logo" href="dashboard.html">Money Manager</a>
+      <nav aria-label="Main navigation">
+        <a href="dashboard.html">Dashboard</a><a class="active" aria-current="page" href="transactions.html">Transactions</a>
+        <a href="add-transaction.html">Add transaction</a><a href="budgets.html">Budgets</a><a href="reports.html">Reports</a><a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div><h1>Transactions</h1><p>Review and manage your money activity.</p></div><a class="btn btn-primary" href="add-transaction.html">+ Add transaction</a></header>
+      <section class="page-content">
+        <section class="card" aria-label="Transaction filters">
+          <div class="transaction-filters">
+            <div class="form-group"><label for="search">Search</label><input id="search" type="search" placeholder="Search transactions"></div>
+            <div class="form-group"><label for="type-filter">Type</label><select id="type-filter"><option value="">All types</option><option value="income">Income</option><option value="expense">Expense</option></select></div>
+            <div class="form-group"><label for="category-filter">Category</label><select id="category-filter"><option value="">All categories</option></select></div>
+            <div class="form-group"><label for="date-from">From</label><input id="date-from" type="date"></div>
+            <div class="form-group"><label for="date-to">To</label><input id="date-to" type="date"></div>
+          </div>
+        </section>
+        <section class="card">
+          <div class="transaction-header"><h2>All transactions</h2><p>0 records</p></div>
+          <div class="table-container">
+            <table>
+              <thead><tr><th scope="col">Description</th><th scope="col">Category</th><th scope="col">Date</th><th scope="col">Type</th><th scope="col">Amount</th><th scope="col">Actions</th></tr></thead>
+              <tbody><tr><td colspan="6">No transactions found.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

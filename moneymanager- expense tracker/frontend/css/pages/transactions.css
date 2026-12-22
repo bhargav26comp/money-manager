@@ -1,0 +1,28 @@
+/* Transactions page */
+
+.transaction-filters {
+  display: grid;
+  grid-template-columns: minmax(180px, 2fr) repeat(4, minmax(0, 1fr));
+  gap: 14px 16px;
+  align-items: end;
+}
+
+@media (max-width: 960px) {
+  .transaction-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .transaction-filters .form-group:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 560px) {
+  .transaction-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .transaction-filters .form-group:first-child {
+    grid-column: auto;
+  }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add transaction | Money Manager</title>
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/pages/add-transaction.css">
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <a class="logo" href="dashboard.html">Money Manager</a>
+      <nav aria-label="Main navigation">
+        <a href="dashboard.html">Dashboard</a><a href="transactions.html">Transactions</a><a class="active" aria-current="page" href="add-transaction.html">Add transaction</a><a href="budgets.html">Budgets</a><a href="reports.html">Reports</a><a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div><h1>Add transaction</h1><p>Record income or an expense.</p></div></header>
+      <section class="page-content transaction-form-container">
+        <form class="card transaction-form" action="#" method="post">
+          <fieldset class="full-width">
+            <legend>Transaction type</legend>
+            <div class="transaction-type-selector">
+              <label><input type="radio" name="type" value="expense" checked> Expense</label>
+              <label><input type="radio" name="type" value="income"> Income</label>
+            </div>
+          </fieldset>
+          <div class="form-group"><label for="amount">Amount (₹)</label><input id="amount" name="amount" type="number" min="0.01" step="0.01" placeholder="0.00" required></div>
+          <div class="form-group"><label for="category">Category</label><select id="category" name="category" required><option value="">Choose category</option><option>Food</option><option>Transport</option><option>Shopping</option><option>Bills</option><option>Salary</option><option>Other</option></select></div>
+          <div class="form-group"><label for="description">Description</label><input id="description" name="description" type="text" maxlength="120" placeholder="What was this for?" required></div>
+          <div class="form-group"><label for="date">Date</label><input id="date" name="date" type="date" required></div>
+          <div class="form-group full-width"><label for="notes">Notes (optional)</label><textarea id="notes" name="notes" rows="4" placeholder="Add any extra details"></textarea></div>
+          <div class="transaction-form-actions"><a class="btn" href="transactions.html">Cancel</a><button class="btn btn-primary" type="submit">Save transaction</button></div>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

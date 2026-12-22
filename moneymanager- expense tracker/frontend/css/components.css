@@ -1,0 +1,176 @@
+/* Reusable app components: cards, tables, summary cards and chart placeholders */
+
+/* Cards */
+
+.card {
+  min-width: 0;
+  padding: 20px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.card > header {
+  margin-bottom: 14px;
+}
+
+.card > header h2 {
+  margin-bottom: 2px;
+}
+
+.card > header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Tables */
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-container table {
+  min-width: 640px;
+  font-size: 14px;
+}
+
+/* Empty tables only show the message, so the headings are not needed yet */
+
+.table-container table:has(td[colspan]) {
+  min-width: 0;
+}
+
+.table-container table:has(td[colspan]) thead {
+  display: none;
+}
+
+.table-container th,
+.table-container td {
+  padding: 11px 12px;
+  border-bottom: 1px solid #e4eae6;
+  text-align: left;
+  vertical-align: top;
+}
+
+.table-container th {
+  color: #46544c;
+  background-color: #f5f7f6;
+  border-bottom-color: var(--border);
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.table-container tbody tr:hover {
+  background-color: #f8faf9;
+}
+
+.table-container tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.table-container td[colspan] {
+  padding: 32px 16px;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* Section header with a title on the left and a link or count on the right */
+
+.transaction-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  margin-bottom: 14px;
+}
+
+.transaction-header h2 {
+  margin-bottom: 0;
+}
+
+.transaction-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.transaction-header > div h2 {
+  margin-bottom: 2px;
+}
+
+.transaction-header a {
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Summary cards shared by Dashboard and Budgets */
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-card .label {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.stat-card .value {
+  margin: 2px 0;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.stat-card > span:last-child:not(.label):not(.value) {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.value {
+  font-weight: 700;
+}
+
+.income {
+  color: var(--income);
+}
+
+.expense {
+  color: var(--expense);
+}
+
+/* Chart placeholders */
+
+.chart-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 240px;
+  padding: 20px;
+  color: var(--muted);
+  background-color: #f8faf9;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+  text-align: center;
+}
+
+.chart-container p {
+  margin: 0;
+  font-size: 14px;
+}

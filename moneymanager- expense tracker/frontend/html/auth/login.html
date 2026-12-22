@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in | Money Manager</title>
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/auth.css">
+</head>
+<body>
+  <main class="auth-page">
+    <section class="auth-container" aria-labelledby="login-title">
+      <header class="auth-header">
+        <a class="logo" href="../index.html">Money Manager</a>
+        <h1 id="login-title">Welcome back</h1>
+        <p>Log in to manage your finances.</p>
+      </header>
+      <form class="auth-form" action="#" method="post">
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+        </div>
+        <button class="btn btn-primary" type="submit">Log in</button>
+      </form>
+      <footer class="auth-footer">
+        <p>Don't have an account? <a href="register.html">Create one</a></p>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>

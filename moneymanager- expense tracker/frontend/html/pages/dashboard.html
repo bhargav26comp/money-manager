@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Money Manager</title>
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/pages/dashboard.css">
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <a class="logo" href="dashboard.html">Money Manager</a>
+      <nav aria-label="Main navigation">
+        <a class="active" aria-current="page" href="dashboard.html">Dashboard</a>
+        <a href="transactions.html">Transactions</a>
+        <a href="add-transaction.html">Add transaction</a>
+        <a href="budgets.html">Budgets</a>
+        <a href="reports.html">Reports</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <div><h1>Dashboard</h1><p>Your financial overview</p></div>
+        <a class="btn btn-primary" href="add-transaction.html">+ Add transaction</a>
+      </header>
+      <section class="page-content">
+        <section class="dashboard-grid" aria-label="Financial summary">
+          <article class="card stat-card"><span class="label">Total balance</span><strong class="value">₹0.00</strong><span>Available balance</span></article>
+          <article class="card stat-card"><span class="label">Total income</span><strong class="value income">₹0.00</strong><span>This month</span></article>
+          <article class="card stat-card"><span class="label">Total expenses</span><strong class="value expense">₹0.00</strong><span>This month</span></article>
+          <article class="card stat-card"><span class="label">Net savings</span><strong class="value">₹0.00</strong><span>This month</span></article>
+        </section>
+        <section class="dashboard-main-grid">
+          <article class="card">
+            <header><h2>Income vs expenses</h2><p>Monthly financial activity</p></header>
+            <div class="chart-container" role="img" aria-label="Chart placeholder. Financial chart will appear here.">
+              <p>Chart will appear here.</p>
+            </div>
+          </article>
+          <article class="card">
+            <header><h2>Spending breakdown</h2><p>Expenses by category</p></header>
+            <div class="chart-container" role="img" aria-label="Spending breakdown chart placeholder">
+              <p>Chart will appear here.</p>
+            </div>
+          </article>
+        </section>
+        <section class="card recent-transactions">
+          <header class="transaction-header"><div><h2>Recent transactions</h2><p>Your latest activity</p></div><a href="transactions.html">View all</a></header>
+          <div class="table-container">
+            <table>
+              <thead><tr><th scope="col">Description</th><th scope="col">Category</th><th scope="col">Date</th><th scope="col">Type</th><th scope="col">Amount</th></tr></thead>
+              <tbody><tr><td colspan="5">No transactions yet. Add a transaction to get started.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

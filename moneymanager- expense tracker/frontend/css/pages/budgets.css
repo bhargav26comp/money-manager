@@ -1,0 +1,47 @@
+/* Budgets page */
+
+.page-content > .dashboard-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.budget-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.budget-card h2 {
+  margin-bottom: 6px;
+}
+
+.budget-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+#create-budget > h2 {
+  margin-bottom: 16px;
+}
+
+#create-budget form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: end;
+}
+
+#create-budget .btn {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+@media (max-width: 640px) {
+  .page-content > .dashboard-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #create-budget form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
